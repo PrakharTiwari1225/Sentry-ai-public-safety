@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 # Global configuration to bypass Matplotlib Pyplot Global Warning in Streamlit Cloud
-st.set_option('deprecation.showPyplotGlobalUse', False)
+#st.set_option('deprecation.showPyplotGlobalUse', False)
 
 # Page Configuration
 st.set_page_config(page_title="SentryAI Dashboard", layout="wide")
