@@ -28,14 +28,21 @@ Secures every audio frame, image, and network log using SHA-256 cryptographic ha
 📊 Performance Benchmarks
 
 Metric / ParameterMeasured PerformanceOperational Impact
-Recall Rate94.2%Successfully catches the vast majority of active scam attempts and fake notes.
+Recall Rate 94.2% Successfully catches the vast majority of active scam attempts and fake notes.
+
 False Positive Rate< 0.08%Prevents daily legitimate user communications from being misflagged.
+
 Speech Inference Latency< 120 msPerforms real-time speech stream analysis during ongoing VoIP calls.
+
 Vision Analysis Speed< 350 ms / imageEnables rapid screening at cash counters and border check-posts.
+
 Graph Traversal Speed5 Hops in < 45 msInstantly traces multi-layered money mule routes across accounts.
 
 👥 Authors & Team Metadata
 Team Name: Team CyberNetra
+
 Lead System Architects: Abhishek Singh, Prakhar Tiwari
+
 Event: ET AI Hackathon 2.0 (Phase 2 Build Sprint)
+
 Target Domain: Law Enforcement Agencies (LEAs), Ministry of Home Affairs (MHA / I4C), and Financial Intelligence Units (FIU)
