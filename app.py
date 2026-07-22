@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 # Global configuration to bypass Matplotlib Pyplot Global Warning
-st.set_option('deprecation.showPyplotGlobalUse', False)
+#st.set_option('deprecation.showPyplotGlobalUse', False)
 
 # 1. Premium Page & Layout Configuration
 st.set_page_config(
