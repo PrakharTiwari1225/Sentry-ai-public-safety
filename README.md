@@ -25,21 +25,8 @@ Maps relationships between phone numbers, proxy IPs, device hashes, bank account
 ⚖️ Legal Evidence Chain (Section 65B Compliance):
 Secures every audio frame, image, and network log using SHA-256 cryptographic hashes, outputting digitally signed forensic PDF reports ready for court proceedings.
 
-📊 Performance Benchmarks
-
-Metric / ParameterMeasured PerformanceOperational Impact
-Recall Rate 94.2% Successfully catches the vast majority of active scam attempts and fake notes.
-
-False Positive Rate< 0.08%Prevents daily legitimate user communications from being misflagged.
-
-Speech Inference Latency< 120 msPerforms real-time speech stream analysis during ongoing VoIP calls.
-
-Vision Analysis Speed< 350 ms / imageEnables rapid screening at cash counters and border check-posts.
-
-Graph Traversal Speed5 Hops in < 45 msInstantly traces multi-layered money mule routes across accounts.
-
-
 👥 Authors & Team Metadata
+
 
 Team Name: Team CyberNetra
 
