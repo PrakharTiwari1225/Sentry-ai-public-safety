@@ -38,6 +38,7 @@ Vision Analysis Speed< 350 ms / imageEnables rapid screening at cash counters an
 
 Graph Traversal Speed5 Hops in < 45 msInstantly traces multi-layered money mule routes across accounts.
 
+
 👥 Authors & Team Metadata
 Team Name: Team CyberNetra
 
