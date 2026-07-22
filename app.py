@@ -5,9 +5,6 @@ import networkx as nx
 import matplotlib.pyplot as plt
 from PIL import Image
 
-# Global configuration to bypass Matplotlib Pyplot Global Warning
-#st.set_option('deprecation.showPyplotGlobalUse', False)
-
 # 1. Premium Page & Layout Configuration
 st.set_page_config(
     page_title="SentryAI Premium Public Safety Suite", 
@@ -62,7 +59,7 @@ st.markdown("""
 
 # --- SIDEBAR PANEL: REGIONAL LANGUAGE CONTROLS ---
 with st.sidebar:
-    st.markdown("<h2 style='color:#00ffcc; border:none;'>🛡️ Citizen Shield Layer</h2>", unsafe_allowed_html=True)
+    st.markdown("<h2 style='color:#00ffcc; border:none;'>🛡️ Citizen Shield Layer</h2>", unsafe_allow_html=True)
     st.markdown("### Multi-Channel Regional Routing")
     selected_lang = st.selectbox(
         "Active Localized NLP Context / भाषा का चयन:",
@@ -77,9 +74,9 @@ with st.sidebar:
 
 # --- MAIN COMMAND CENTER DISPLAY ---
 st.title("🛡️ SentryAI: Digital Public Safety Intelligence Platform")
-st.markdown("<p style='font-size:16px; color:#94a3b8;'>Enterprise Multi-Agent Pipeline for Predictive Threat Neutralization & Cross-Agency Ingestion</p>", unsafe_allowed_html=True)
+st.markdown("<p style='font-size:16px; color:#94a3b8;'>Enterprise Multi-Agent Pipeline for Predictive Threat Neutralization & Cross-Agency Ingestion</p>", unsafe_allow_html=True)
 
-# Real-Time Operational Overview Cards (Boosts Innovation Grid Marks)
+# Real-Time Operational Overview Cards
 st.markdown("### 📊 Live Analytical Matrix")
 m1, m2, m3, m4 = st.columns(4)
 with m1: st.metric(label="Scam Compounds Tracked", value="142 Active Nodes", delta="+12% Cross-Border")
@@ -87,7 +84,7 @@ with m2: st.metric(label="FICN Identification Latency", value="18 Milliseconds",
 with m3: st.metric(label="Digital Arrest Lines Intercepted", value="2,419 Sessions", delta="94.2% Recall Rate")
 with m4: st.metric(label="System False Positive Ratio", value="0.021%", delta="Strict Citizen Guardrail")
 
-st.markdown("<br>", unsafe_allowed_html=True)
+st.markdown("<br>", unsafe_allow_html=True)
 
 # --- MODULE 1: NLP SCAM CLASSIFIER ---
 st.header("⚡ 1. Real-Time Digital Arrest Scam Classifier")
@@ -108,7 +105,7 @@ with col1:
             score = sum(weight for word, weight in scam_weights.items() if word in user_transcript.lower())
             final_score = min(score + 10 if score > 0 else 2, 100)
             
-            st.markdown(f"**Classification Confidence Matrix:**")
+            st.markdown("**Classification Confidence Matrix:**")
             st.progress(final_score / 100)
             
             if final_score >= 50:
@@ -129,9 +126,9 @@ with col2:
     <li><b>Sequence Matrix:</b> Profiles chronological lifecycle markers (Isolation ➔ Threat ➔ Extortion).</li>
     </ul>
     </div>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
-st.markdown("<br>", unsafe_allowed_html=True)
+st.markdown("<br>", unsafe_allow_html=True)
 
 # --- MODULE 2: COMPUTER VISION CURRENCY NOTE AGENT ---
 st.header("💵 2. Counterfeit Currency Verification Agent")
@@ -164,9 +161,9 @@ with col4:
     <li><b>Edge Adaptability:</b> Lightweight model weight distribution tailored for field officer terminals.</li>
     </ul>
     </div>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
-st.markdown("<br>", unsafe_allowed_html=True)
+st.markdown("<br>", unsafe_allow_html=True)
 
 # --- MODULE 3: GRAPH NETWORK MAP ---
 st.header("🕸️ 3. Fraud Network Graph Intelligence Agent")
