@@ -58,7 +58,7 @@ st.markdown("""
     /* Input Boxes Styling */
     textarea { background-color: #161b26 !important; color: #ffffff !important; border: 1px solid #334155 !important; border-radius: 8px !important; }
     </style>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
 # --- SIDEBAR PANEL: REGIONAL LANGUAGE CONTROLS ---
 with st.sidebar:
