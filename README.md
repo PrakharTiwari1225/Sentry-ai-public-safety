@@ -30,7 +30,7 @@ Maps relationships between phone numbers, proxy IPs, device hashes, bank account
 ⚖️ Legal Evidence Chain (Section 65B Compliance):
 Secures every audio frame, image, and network log using SHA-256 cryptographic hashes, outputting digitally signed forensic PDF reports ready for court proceedings.
 
-👥 Authors & Team Metadata
+👥 Authors & Team Metadata:-
 
 
 Team Name: Team CyberNetra
